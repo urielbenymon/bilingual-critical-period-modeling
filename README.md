@@ -2,7 +2,7 @@
 
 Code and analysis outputs for the manuscript **"Modeling Bilingual Learning Through LLM Training: A Critical-Period Exploration"** by Uriel Benymon, Tristan Whipps, and Armita Ghobadi.
 
-- **Authors:** Uriel Benymon, Tristan Whipps, and Armita Ghobadi (Benymon and Whipps contributed equally)
+- **Authors:** Uriel Benymon, Tristan Whipps, and Armita Ghobadi
 - **Principal investigator:** Armita Ghobadi, Department of Psychology, Barnard College
 - **Contact:** Uriel Benymon (Department of Computer Science, Columbia University)
 
